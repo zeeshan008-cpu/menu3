@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VIP Restaurant, Botad | Menu</title>
+<meta name="description" content="Pure vegetarian menu of VIP Restaurant, Botad, Gujarat. Jain food available.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0708;--card:#150d0f;--gold:#d4af37;--gold2:#f3d98b;--red:#9b1c2c;--txt:#f1e8d8;--mute:#a89c88;--veg:#2ecc71}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:radial-gradient(ellipse at top,#2a0f15 0,var(--bg) 55%);color:var(--txt);font-family:'Poppins',sans-serif;font-weight:300;min-height:100vh;overflow-x:hidden;animation:load 1.2s ease both}
+@keyframes load{from{opacity:0;filter:blur(8px)}to{opacity:1;filter:none}}
+#fx{position:fixed;inset:0;z-index:0;pointer-events:none}
+header,main,footer,nav{position:relative;z-index:1}
+header{text-align:center;padding:70px 20px 30px}
+.crest{font-family:'Cinzel',serif;color:var(--gold);letter-spacing:.5em;font-size:.8rem}
+h1{font-family:'Cinzel',serif;font-weight:900;font-size:clamp(3rem,13vw,7rem);color:var(--gold2);letter-spacing:.08em;line-height:1.05;margin:10px 0;animation:glow 3s ease-in-out infinite alternate}
+@keyframes glow{from{text-shadow:0 0 8px #d4af3755,0 0 20px #d4af3733}to{text-shadow:0 0 14px #f3d98b,0 0 40px #d4af37,0 0 80px #9b1c2c}}
+h1 small{display:block;font-size:.3em;letter-spacing:.5em;color:var(--gold)}
+.tag{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.3rem;color:var(--mute)}
+.badges{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:22px;font-size:.8rem}
+.badges span{border:1px solid #d4af3766;border-radius:30px;padding:6px 14px;color:var(--gold2)}
+nav{position:sticky;top:0;z-index:5;background:#0b0708ee;backdrop-filter:blur(8px);border-block:1px solid #d4af3733;display:flex;gap:8px;overflow-x:auto;padding:10px 14px;scrollbar-width:none}
+nav a{flex:none;color:var(--txt);text-decoration:none;font-size:.78rem;padding:6px 14px;border-radius:20px;border:1px solid #d4af3744;transition:.3s}
+nav a:hover,nav a:focus-visible{background:var(--gold);color:#000;outline:0}
+main{max-width:1100px;margin:0 auto;padding:20px 16px 40px}
+section{margin-top:48px;scroll-margin-top:64px}
+h2{font-family:'Cinzel',serif;font-size:clamp(1.5rem,5vw,2.3rem);color:var(--gold);text-align:center;margin-bottom:6px}
+h2::after{content:"";display:block;width:90px;height:2px;margin:12px auto 0;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.sub{text-align:center;font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--mute);margin-bottom:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px;margin-top:22px}
+.item{display:flex;gap:12px;align-items:flex-start;background:linear-gradient(135deg,var(--card),#1c1013);border:1px solid #d4af3722;border-left:3px solid var(--veg);border-radius:10px;padding:14px;opacity:0;transform:translateY(24px);transition:opacity .6s,transform .6s,box-shadow .3s,border-color .3s,background .3s}
+.item.show{opacity:1;transform:none}
+.item:hover{transform:translateY(-4px) scale(1.015);border-color:var(--gold);box-shadow:0 8px 28px #d4af3726;background:linear-gradient(135deg,#1e1215,#2a1519)}
+.veg{flex:none;width:16px;height:16px;border:2px solid var(--veg);border-radius:3px;display:grid;place-items:center;margin-top:4px}
+.veg::after{content:"";width:8px;height:8px;border-radius:50%;background:var(--veg)}
+.info{flex:1;min-width:0}
+.name{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:1.2rem;line-height:1.25}
+.desc{font-size:.76rem;color:var(--mute);margin-top:3px}
+.b{display:inline-block;font-size:.62rem;font-weight:500;border-radius:4px;padding:2px 7px;margin:5px 5px 0 0}
+.chef{background:linear-gradient(90deg,var(--gold),var(--gold2));color:#2a1a00}
+.fam{background:var(--red);color:#fff}
+.price{font-family:'Cinzel',serif;font-weight:700;color:var(--gold2);font-size:1.05rem;white-space:nowrap;text-align:right}
+.price::before{content:"₹";font-size:.8em;margin-right:1px;color:var(--gold)}
+footer{max-width:900px;margin:30px auto 0;padding:30px 20px 50px;text-align:center}
+.box{border:1px solid #d4af3744;border-radius:14px;padding:20px;margin-bottom:18px;background:#150d0fcc}
+.box h3{font-family:'Cinzel',serif;color:var(--gold);margin-bottom:10px}
+.box ul{list-style:none;font-size:.9rem;line-height:1.9}
+.big{font-family:'Cinzel',serif;font-size:clamp(1.8rem,7vw,2.8rem);color:var(--gold2);text-decoration:none;display:block;margin:8px 0}
+footer p{color:var(--mute);font-size:.85rem;line-height:1.8}
+footer a{color:var(--gold2)}
+.note{margin-top:20px;font-style:italic;color:var(--gold);font-size:.95rem}
+@media(max-width:380px){.grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.item{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<canvas id="fx" aria-hidden="true"></canvas>
+<header>
+  <div class="crest">★ BOTAD, GUJARAT ★</div>
+  <h1><small>THE</small>VIP<small>RESTAURANT</small></h1>
+  <p class="tag">A Fusion of Tastes and Entertainment</p>
+  <div class="badges"><span>100% Pure Vegetarian</span><span>Jain Food Available</span><span>AC Banquet Hall</span></div>
+</header>
+<nav id="nav" aria-label="Menu categories"></nav>
+<main id="menu"></main>
+<footer>
+  <div class="box"><h3>Special Note</h3><ul>
+    <li>Jain Food Available</li><li>We Serve Only Vegetarian Food</li>
+    <li>Food preparation time 15–20 minutes after placing order</li>
+    <li>Order once placed will not be cancelled</li><li>Available food only served</li>
+    <li>Outside food not allowed</li><li>Please do not ask for discount &amp; no bargaining</li></ul></div>
+  <div class="box"><h3>We Also Have This Facility</h3>
+    <p>AC Banquet Hall (3600 Sq.ft.) | Party Plot (18000 Sq.ft.)<br>We feel pleasure to manage your Birthday, Anniversary, Marriage, Corporate Meeting &amp; Event with our dedicated team so you can enjoy your event.</p></div>
+  <p class="tag">“Your Suggestion is Our Superpower”</p>
+  <a class="big" href="tel:6351622007">6351622007</a>
+  <p><a href="mailto:viprestaurant@gmail.com">viprestaurant@gmail.com</a><br>www.viprestaurant.in &nbsp;|&nbsp; Instagram @viprestaurant &nbsp;|&nbsp; Facebook /viprestaurant</p>
+  <p class="note">All rates are inclusive of taxes.</p>
+</footer>
+<script>
+/* Format: Name|Price|Description|flags  (c = Chef's Special, f = Family) */
+const M=[
+["Starters","",`Veg.Manchurian Dry/Gravy|170/150||c
+Dragon Potato|150
+Crispy Vegetable|170
+Veg.Harabhara Kabab|180
+Veg. Seekh Kabab|170
+Chinese Bhel|170
+Veg. Spring Roll|170
+Crispy Corn|190
+Najakat Aloo|190
+Corn Cheese Balls|200
+Paneer Chilly Dry|210
+Paneer Tikka Dry|220
+Chef Sp Platter|240||cf
+Quesadillas|240|Tortilla fill with corn, paneer, beans, capsicum, tomato topped with cheese`],
+["Pasta & Baked Dish","",`Baked Macroni|230
+Baked Macroni With Pineapple|240||c
+Choice Of Pasta|240|Penne / Fusilli / Macroni. Choice of sauce: Alfredo / Arrabita / Cheese
+Veg Lasagna|270|Three layers, different sauce, veg pasta sheets with cheese baked`],
+["Salad / Papad / Raita","",`Roasted Papad With Green Chatni|25
+Fried Papad|30
+Masala Papad|40
+Cheese Masala Papad|50
+Plain Curd|50
+Veg. Raita / Bundi / Pineapple|60/70/80
+Tomato Salad|60
+Kachumber Salad|70
+Green Salad|70
+Peanut Salad|80`],
+["Pizza","",`Margherita Pizza|190|Tomato, oregano, cheese
+Vegetable Pizza|200|Onion, tomato, capsicum & cheese
+Italian Pizza|200|Capsicum, onion, macroni, black olives, oregano, cheese
+Tandoori Paneer Pizza|210|Roasted paneer, onion, tomato, capsicum, cheese & oregano
+Yum Dum Pizza|210|Spinach, burnt garlic, chilly, paneer`],
+["Sandwiches","Grilled & non grilled",`Bread Butter|40
+Bread Butter Jam|60
+Veg. Sandwich|70
+Cheese Sandwich|80
+Veg. Cheese Sandwich|90
+Cheese Garlic Bread|100
+French Fries|80
+Peri Peri French Fries|100
+Chocolate Sandwich|120`],
+["Sizzler","",`Vegetable Sizzler|380|Crispy veg cutlets, french fries, butter rice, macroni with arrabita sauce|f
+Chinese Sizzler|400|Veg fried rice, manchurian, spring roll, paneer with Chinese sauce|f
+Paneer Sashalik Sizzler|420|Roasted paneer cubes, yellow rice, assorted saute veg, french fries served with red sauce|f
+Italian Sizzler|400|Penne, fusilli, macaroni pasta & three types of different sauce with saute vegetable|f`],
+["Chinese Main Course","",`Veg Hakka Noodles|160
+Schezwan Noodles|180
+Veg Manchurian Dry/Gravy|170/150||c
+Manchurian Noodles|170
+Veg Fried Rice|170
+Burnt Garlic Noodles|180
+Mexican Hot Pot Rice|230`],
+["Indian Main Course","Paneer Speciality",`Palak Paneer|190
+Paneer Chatpata|210
+Paneer Butter Masala|220
+Paneer Tikka Masala|220
+Paneer Handi|220
+Paneer Lazeez|220
+Paneer Kadai|220
+Paneer Bhurjee|240
+Paneer Tufani|240
+Paneer Lababdar|230
+Paneer Jwalamukhi|240
+Sizzling Paneer|240
+Paneer Barbeque|240||c
+Paneer Angara|240
+Chef Special|270||cf`],
+["Vegetable Speciality","",`Aloo (Rasswala / Mutter / Jeera)|150
+Chana Masala|150
+Mix Veg|180
+Subz|190|Veg Kadai / Veg Handi / Veg Kolhapuri
+Veg Jaipuri|200
+Veg Makhanwala|200
+Veg Angara|210
+Veg Jwalamukhi|210
+Veg Tufani|210
+Veg Diwani Handi|220
+Navaratna Korma (Sweet)|210
+TGG Special|299||cf`],
+["Kaju / Cheese / Kofta","",`Veg Kofta|189
+Nargis Kofta|199
+Malai Kofta (Sweet)|199
+Kaju Curry|249
+Cheese Angoori|249
+Koya Kaju|249
+Kaju Cheese Masala|269
+Kaju Butter Masala|259
+Cheese Butter Masala|269
+Kaju Tawa Paneer Masala|269`],
+["Indian Breads","",`Fulka Roti (Plain/Butter)|20/25
+Tandoor Roti (Plain/Butter)|30/35
+Naan (Plain/Butter)|50/55
+Kulcha (Plain/Butter)|55/60
+Paratha (Plain/Butter)|55/60
+Roti|50|Missi / Jeera / Dhaba / Ajwain
+Garlic Naan|80
+Cheese Naan|90
+Cheese Garlic Naan|100
+Lachha Paratha|80
+Aloo Paratha With Curd|110
+Paneer Paratha With Curd|120
+Assorted Bread Basket|260||f`],
+["Basmati Rice","",`Steam Rice|110
+Jeera Rice|130
+Veg. Pulav|150
+Dal Masala Khichadi|160
+Veg Biryani|160
+Hydrabadi Biryani|170
+Dum Biryani|180
+Sizzling Biryani|200
+Burnt Garlic Rice|180`],
+["Dal","",`Dal Fried|130
+Dal Tadka|140
+Dal Makhani|170`],
+["Desserts","",`Gulab Jamun 2 Pieces|60
+Ice-Cream|60|Chocolate / Vanilla / Strawberry
+Gulab Jamun With Vanilla Ice-Cream|100
+Sizzling Hot Brownie|159||c`],
+["Appetizer","Beverages",`Fresh Lemon Water (Sweet/Salt)|30
+Fresh Lemon Soda (Sweet/Salt)|40
+Butter Milk|30
+Butter Milk (Masala)|40
+Hot Coffee|40
+Cold Coffee|80
+Cold Coffee With Ice-Cream|100
+Masala Tea|50
+Lassi (Sweet/Salt)|50
+Special Lassi|80`],
+["Mocktail","",`Fruit Punch|90|Pineapple, orange, mango juice with vanilla ice-cream
+Blue Lagoon|90|Blue curacao, lemon juice, soda & sprite
+Mint Mojito|90|Mint syrup, lemon juice, mint leaves with sprite
+Pina Colada|110|Pineapple juice, pineapple crushed, coconut milk with vanilla ice-cream`],
+["Milk Shake","",`Milk Shake|70|Chocolate / Vanilla / Strawberry
+Oreo Cookies Milk Shake|70
+Kit-Kat Milk Shake|100
+Special Shake|110`],
+["Soup","",`Cream of Tomato Soup|90
+Sweet Corn (Veg/Plain) Soup|90
+Lemon Coriander Soup|90
+Veg. Manchow Soup|100
+Cheese Corn Tomato Soup|100
+Minestrone Soup|100
+Hot Bean Corn Soup|110
+Veg. Hot & Sour Soup|110
+Broccoli Almond Soup|120`]
+];
+const $=s=>document.querySelector(s),esc=s=>s.replace(/&/g,"&amp;").replace(/</g,"&lt;");
+const menu=$("#menu"),nav=$("#nav");
+M.forEach(([t,s,raw],i)=>{
+  nav.insertAdjacentHTML("beforeend",`<a href="#c${i}">${esc(t)}</a>`);
+  const items=raw.split("\n").map(l=>{const[n,p,d,f]=l.split("|");return `<article class="item"><span class="veg" title="Vegetarian"></span><div class="info"><div class="name">${esc(n)}</div>${d?`<div class="desc">${esc(d)}</div>`:""}${(f||"").includes("c")?'<span class="b chef">★ Chef\'s Special</span>':""}${(f||"").includes("f")?'<span class="b fam">Family</span>':""}</div><div class="price">${p}</div></article>`}).join("");
+  menu.insertAdjacentHTML("beforeend",`<section id="c${i}"><h2>${esc(t)}</h2>${s?`<p class="sub">${esc(s)}</p>`:""}<div class="grid">${items}</div></section>`);
+});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const k=[...e.target.parentNode.children].indexOf(e.target);e.target.style.transitionDelay=(k%6)*80+"ms";e.target.classList.add("show");io.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll(".item").forEach(e=>io.observe(e));
+/* floating gold particles */
+const cv=$("#fx"),cx=cv.getContext("2d");let W,H,P=[];
+function rs(){W=cv.width=innerWidth;H=cv.height=innerHeight}
+addEventListener("resize",rs);rs();
+for(let i=0;i<55;i++)P.push({x:Math.random()*W,y:Math.random()*H,r:Math.random()*2+.5,v:Math.random()*.4+.15,d:Math.random()*2*Math.PI,a:Math.random()*.5+.2});
+(function f(){cx.clearRect(0,0,W,H);P.forEach(p=>{p.y-=p.v;p.x+=Math.sin(p.d+=.01)*.4;if(p.y<-5){p.y=H+5;p.x=Math.random()*W}cx.beginPath();cx.arc(p.x,p.y,p.r,0,7);cx.fillStyle=`rgba(243,217,139,${p.a})`;cx.shadowBlur=8;cx.shadowColor="#d4af37";cx.fill()});requestAnimationFrame(f)})();
+</script>
+</body>
+</html>
